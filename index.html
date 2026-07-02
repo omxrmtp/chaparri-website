@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Descubre la Reserva Ecológica de Chaparri: turismo de aventura, conservación y biodiversidad en el bosque seco de Lambayeque, Perú." />
+  <title>Chaparri · Vida Silvestre — Reserva Ecológica de Lambayeque</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/reset.css" />
+  <link rel="stylesheet" href="assets/css/variables.css" />
+  <link rel="stylesheet" href="assets/css/typography.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+  <link rel="stylesheet" href="assets/css/sections.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23C8A464'/%3E%3Cpath d='M30 70 L50 30 L70 70 Z' fill='%233E2C1C'/%3E%3Ccircle cx='50' cy='55' r='5' fill='%23F4E8D8'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <svg class="loader__logo" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M30 70 L50 25 L70 70 Z" fill="currentColor" />
+        <circle cx="50" cy="55" r="6" fill="var(--cream)" />
+        <circle cx="50" cy="55" r="3" fill="var(--brown-deep)" />
+      </svg>
+      <p class="loader__text" data-es="Cargando la reserva" data-en="Loading the reserve">Cargando la reserva</p>
+      <div class="loader__bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="nav" id="nav">
+    <a href="#hero" class="nav__logo">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M30 70 L50 25 L70 70 Z" fill="currentColor" />
+        <circle cx="50" cy="55" r="5" fill="var(--cream)" />
+      </svg>
+      <span>CHAPARRI</span>
+    </a>
+
+    <nav class="nav__menu">
+      <a href="#reserva" data-es="La Reserva" data-en="The Reserve">La Reserva</a>
+      <a href="#biodiversidad" data-es="Biodiversidad" data-en="Wildlife">Biodiversidad</a>
+      <a href="#experiencias" data-es="Experiencias" data-en="Experiences">Experiencias</a>
+      <a href="#galeria" data-es="Galería" data-en="Gallery">Galería</a>
+      <a href="#visita" data-es="Visítanos" data-en="Visit">Visítanos</a>
+      <a href="#conservacion" data-es="Conservación" data-en="Conservation">Conservación</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Cambiar idioma">
+        <span class="lang-toggle__option lang-toggle__option--active" data-lang="es">ES</span>
+        <span class="lang-toggle__divider">/</span>
+        <span class="lang-toggle__option" data-lang="en">EN</span>
+      </button>
+      <a href="#visita" class="nav__cta" data-es="Reservar tour" data-en="Book tour">Reservar tour</a>
+      <button class="nav__burger" id="navBurger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <div class="hero__img" style="background-image: url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=2400&q=85')"></div>
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="hero__content">
+        <span class="hero__eyebrow" data-es="Reserva Ecológica · Lambayeque, Perú" data-en="Ecological Reserve · Lambayeque, Peru">Reserva Ecológica · Lambayeque, Perú</span>
+        <h1 class="hero__title">
+          <span class="line" data-es="Donde el" data-en="Where the">Donde el</span>
+          <span class="line line--italic" data-es="desierto" data-en="desert">desierto</span>
+          <span class="line" data-es="cobra vida" data-en="comes alive">cobra vida</span>
+        </h1>
+        <p class="hero__subtitle" data-es="Un santuario de 7,000 hectáreas donde el oso de anteojos, el guan blanco y el cóndor andino escriben una historia de conservación y esperanza en el corazón del bosque seco peruano."
+           data-en="A 7,000-hectare sanctuary where the spectacled bear, white-winged guan, and Andean condor write a story of conservation and hope in the heart of the Peruvian dry forest.">
+          Un santuario de 7,000 hectáreas donde el oso de anteojos, el guan blanco y el cóndor andino escriben una historia de conservación y esperanza en el corazón del bosque seco peruano.
+        </p>
+        <div class="hero__cta">
+          <a href="#reserva" class="btn btn--primary">
+            <span data-es="Explorar la reserva" data-en="Explore the reserve">Explorar la reserva</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#visita" class="btn btn--ghost">
+            <span data-es="Cómo llegar" data-en="How to visit">Cómo llegar</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__scroll">
+        <span data-es="Scroll" data-en="Scroll">Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+
+      <div class="marquee">
+        <div class="marquee__track">
+          <span data-es="Oso de Anteojos" data-en="Spectacled Bear">Oso de Anteojos</span><span>·</span>
+          <span data-es="Guan Blanco" data-en="White-winged Guan">Guan Blanco</span><span>·</span>
+          <span data-es="Cóndor Andino" data-en="Andean Condor">Cóndor Andino</span><span>·</span>
+          <span data-es="Pava Aliblanca" data-en="White-winged Guan">Pava Aliblanca</span><span>·</span>
+          <span data-es="Bosque Seco" data-en="Dry Forest">Bosque Seco</span><span>·</span>
+          <span data-es="Conservación" data-en="Conservation">Conservación</span><span>·</span>
+          <span data-es="Avistamiento" data-en="Birdwatching">Avistamiento</span><span>·</span>
+          <span data-es="Helicoprion" data-en="Helicoprion">Helicoprion</span><span>·</span>
+          <span data-es="Oso de Anteojos" data-en="Spectacled Bear">Oso de Anteojos</span><span>·</span>
+          <span data-es="Guan Blanco" data-en="White-winged Guan">Guan Blanco</span><span>·</span>
+          <span data-es="Cóndor Andino" data-en="Andean Condor">Cóndor Andino</span><span>·</span>
+          <span data-es="Pava Aliblanca" data-en="White-winged Guan">Pava Aliblanca</span><span>·</span>
+          <span data-es="Bosque Seco" data-en="Dry Forest">Bosque Seco</span><span>·</span>
+          <span data-es="Conservación" data-en="Conservation">Conservación</span><span>·</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" id="stats">
+      <div class="stats__grid">
+        <div class="stat">
+          <div class="stat__number" data-target="7000" data-suffix="+"><span class="stat__unit">ha</span></div>
+          <p class="stat__label" data-es="Hectáreas protegidas" data-en="Protected hectares">Hectáreas protegidas</p>
+        </div>
+        <div class="stat">
+          <div class="stat__number" data-target="220" data-suffix="+"></div>
+          <p class="stat__label" data-es="Especies de fauna" data-en="Wildlife species">Especies de fauna</p>
+        </div>
+        <div class="stat">
+          <div class="stat__number" data-target="40" data-suffix="+"><span class="stat__unit">años</span></div>
+          <p class="stat__label" data-es="De conservación" data-en="Of conservation">De conservación</p>
+        </div>
+        <div class="stat">
+          <div class="stat__number" data-target="85" data-suffix="+"></div>
+          <p class="stat__label" data-es="Especies endémicas" data-en="Endemic species">Especies endémicas</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="reserva" id="reserva">
+      <div class="reserva__header">
+        <span class="eyebrow" data-es="01 · La Reserva" data-en="01 · The Reserve">01 · La Reserva</span>
+        <h2 class="section-title">
+          <span data-es="Una historia de" data-en="A story of">Una historia de</span>
+          <em data-es="pasión y paleontología" data-en="passion and paleontology">pasión y paleontología</em>
+        </h2>
+      </div>
+
+      <div class="reserva__grid">
+        <div class="reserva__text">
+          <p class="lead" data-es="Chaparri es mucho más que una reserva: es el sueño cumplido de un visionario que convirtió un desierto en un refugio para la vida silvestre."
+             data-en="Chaparri is much more than a reserve: it is the fulfilled dream of a visionary who turned a desert into a refuge for wildlife.">
+            Chaparri es mucho más que una reserva: es el sueño cumplido de un visionario que convirtió un desierto en un refugio para la vida silvestre.
+          </p>
+          <p data-es="Fundada en el año 2001 por el ingeniero Oswaldo Olivas, la reserva nació con la misión de proteger el bosque seco ecuatorial y su biodiversidad. En 1999, un descubrimiento extraordinario marcó su historia: el hallazgo de un fósil de Helicoprion, un tiburón prehistórico de 250 millones de años, convirtiéndola también en un sitio paleontológico de relevancia mundial."
+             data-en="Founded in 2001 by engineer Oswaldo Olivas, the reserve was born with the mission of protecting the equatorial dry forest and its biodiversity. In 1999, an extraordinary discovery marked its history: the finding of a Helicoprion fossil, a 250-million-year-old prehistoric shark, making it also a paleontological site of global relevance.">
+            Fundada en el año 2001 por el ingeniero Oswaldo Olivas, la reserva nació con la misión de proteger el bosque seco ecuatorial y su biodiversidad. En 1999, un descubrimiento extraordinario marcó su historia: el hallazgo de un fósil de Helicoprion, un tiburón prehistórico de 250 millones de años, convirtiéndola también en un sitio paleontológico de relevancia mundial.
+          </p>
+          <p data-es="Hoy, Chaparri es modelo de ecoturismo comunitario, investigación científica y educación ambiental en el norte del Perú."
+             data-en="Today, Chaparri is a model of community ecotourism, scientific research, and environmental education in northern Peru.">
+            Hoy, Chaparri es modelo de ecoturismo comunitario, investigación científica y educación ambiental en el norte del Perú.
+          </p>
+
+          <div class="reserva__quote">
+            <svg viewBox="0 0 32 32" fill="currentColor"><path d="M9 8C5 8 2 11 2 15v9h9V15H6c0-2 1-3 3-3V8zm18 0c-4 0-7 3-7 7v9h9V15h-5c0-2 1-3 3-3V8z"/></svg>
+            <blockquote data-es="No se puede amar lo que no se conoce, y no se puede proteger lo que no se ama." data-en="You cannot love what you don't know, and you cannot protect what you don't love.">
+              No se puede amar lo que no se conoce, y no se puede proteger lo que no se ama.
+            </blockquote>
+            <cite data-es="— Oswaldo Olivas, Fundador" data-en="— Oswaldo Olivas, Founder">— Oswaldo Olivas, Fundador</cite>
+          </div>
+        </div>
+
+        <div class="reserva__media">
+          <div class="reserva__img" style="background-image: url('https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?w=1200&q=85')"></div>
+          <div class="reserva__img reserva__img--small" style="background-image: url('https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=900&q=85')"></div>
+          <div class="reserva__badge">
+            <span class="reserva__badge-year">2001</span>
+            <span class="reserva__badge-text" data-es="Año de fundación" data-en="Year founded">Año de fundación</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="biodiversidad" id="biodiversidad">
+      <div class="biodiversidad__header">
+        <span class="eyebrow" data-es="02 · Biodiversidad" data-en="02 · Wildlife">02 · Biodiversidad</span>
+        <h2 class="section-title">
+          <span data-es="Habitantes del" data-en="Inhabitants of the">Habitantes del</span>
+          <em data-es="bosque seco" data-en="dry forest">bosque seco</em>
+        </h2>
+        <p class="section-intro" data-es="Arrastra para descubrir las especies que habitan este ecosistema único. Algunas son verdaderos fantasmas de la naturaleza: esquivas, majestuosas y en peligro de extinción."
+           data-en="Drag to discover the species that inhabit this unique ecosystem. Some are true ghosts of nature: elusive, majestic, and endangered.">
+          Arrastra para descubrir las especies que habitan este ecosistema único. Algunas son verdaderos fantasmas de la naturaleza: esquivas, majestuosas y en peligro de extinción.
+        </p>
+      </div>
+
+      <div class="biodiversidad__track" id="biodiversidadTrack">
+        <article class="species" data-species="oso">
+          <div class="species__img" style="background-image: url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=1200&q=85')"></div>
+          <div class="species__content">
+            <span class="species__status" data-es="En Peligro" data-en="Endangered">En Peligro</span>
+            <h3 class="species__name" data-es="Oso de Anteojos" data-en="Spectacled Bear">Oso de Anteojos</h3>
+            <p class="species__sci">Tremarctos ornatus</p>
+            <p class="species__fact" data-es="Único oso nativo de Sudamérica. Chaparri es uno de los últimos refugios de la especie en la costa peruana."
+               data-en="The only native bear in South America. Chaparri is one of the last refuges for the species on the Peruvian coast.">
+              Único oso nativo de Sudamérica. Chaparri es uno de los últimos refugios de la especie en la costa peruana.
+            </p>
+          </div>
+        </article>
+
+        <article class="species" data-species="guan">
+          <div class="species__img" style="background-image: url('https://images.unsplash.com/photo-1444464666168-49d633b86797?w=1200&q=85')"></div>
+          <div class="species__content">
+            <span class="species__status" data-es="En Peligro Crítico" data-en="Critically Endangered">En Peligro Crítico</span>
+            <h3 class="species__name" data-es="Guan Blanco" data-en="White-winged Guan">Guan Blanco</h3>
+            <p class="species__sci">Penelope albipennis</p>
+            <p class="species__fact" data-es="Ave endémica del norte del Perú. Chaparri fue clave en su salvación: de 79 ejemplares a más de 800 en libertad."
+               data-en="A bird endemic to northern Peru. Chaparri was key to its salvation: from 79 specimens to more than 800 in the wild.">
+              Ave endémica del norte del Perú. Chaparri fue clave en su salvación: de 79 ejemplares a más de 800 en libertad.
+            </p>
+          </div>
+        </article>
+
+        <article class="species" data-species="condor">
+          <div class="species__img" style="background-image: url('https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=1200&q=85')"></div>
+          <div class="species__content">
+            <span class="species__status" data-es="Vulnerable" data-en="Vulnerable">Vulnerable</span>
+            <h3 class="species__name" data-es="Cóndor Andino" data-en="Andean Condor">Cóndor Andino</h3>
+            <p class="species__sci">Vultur gryphus</p>
+            <p class="species__fact" data-es="El ave voladora más grande del mundo. Sobrevuela los cerros de Chaparri durante la temporada seca."
+               data-en="The largest flying bird in the world. It soars over the Chaparri hills during the dry season.">
+              El ave voladora más grande del mundo. Sobrevuela los cerros de Chaparri durante la temporada seca.
+            </p>
+          </div>
+        </article>
+
+        <article class="species" data-species="pava">
+          <div class="species__img" style="background-image: url('https://images.unsplash.com/photo-1591608971362-f08b2a75731a?w=1200&q=85')"></div>
+          <div class="species__content">
+            <span class="species__status" data-es="En Peligro" data-en="Endangered">En Peligro</span>
+            <h3 class="species__name" data-es="Pava Aliblanca" data-en="White-winged Guan">Pava Aliblanca</h3>
+            <p class="species__sci">Penelope albipennis</p>
+            <p class="species__fact" data-es="Símbolo de la reserva. Su nombre científico significa 'ala blanca' y es endémica de los bosques secos lambayecanos."
+               data-en="Symbol of the reserve. Its scientific name means 'white wing' and it is endemic to the Lambayeque dry forests.">
+              Símbolo de la reserva. Su nombre científico significa "ala blanca" y es endémica de los bosques secos lambayecanos.
+            </p>
+          </div>
+        </article>
+
+        <article class="species" data-species="zorro">
+          <div class="species__img" style="background-image: url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=1200&q=85')"></div>
+          <div class="species__content">
+            <span class="species__status" data-es="Preocupación Menor" data-en="Least Concern">Preocupación Menor</span>
+            <h3 class="species__name" data-es="Zorro Costeño" data-en="Sechuran Fox">Zorro Costeño</h3>
+            <p class="species__sci">Lycalopex sechurae</p>
+            <p class="species__fact" data-es="Endémico del desierto costero peruano. Hábil cazador nocturno que recorre los senderos de la reserva al caer el sol."
+               data-en="Endemic to the Peruvian coastal desert. A skilled nocturnal hunter that roams the reserve's trails at sunset.">
+              Endémico del desierto costero peruano. Hábil cazador nocturno que recorre los senderos de la reserva al caer el sol.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experiencias" id="experiencias">
+      <div class="experiencias__header">
+        <span class="eyebrow" data-es="03 · Experiencias" data-en="03 · Experiences">03 · Experiencias</span>
+        <h2 class="section-title">
+          <span data-es="Vive la" data-en="Live the">Vive la</span>
+          <em data-es="aventura" data-en="adventure">aventura</em>
+        </h2>
+        <p class="section-intro" data-es="Cinco experiencias diseñadas para conectar con la naturaleza, aprender de los guías locales y descubrir los secretos de uno de los ecosistemas más fascinantes del Perú."
+           data-en="Five experiences designed to connect with nature, learn from local guides, and discover the secrets of one of the most fascinating ecosystems in Peru.">
+          Cinco experiencias diseñadas para conectar con la naturaleza, aprender de los guías locales y descubrir los secretos de uno de los ecosistemas más fascinantes del Perú.
+        </p>
+      </div>
+
+      <div class="experiencias__grid">
+        <a href="#visita" class="exp-card" data-idx="01">
+          <div class="exp-card__img" style="background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=85')"></div>
+          <div class="exp-card__body">
+            <span class="exp-card__num">01</span>
+            <h3 data-es="Trekking del Oso" data-en="Bear Trek">Trekking del Oso</h3>
+            <p data-es="Recorrido de 4 horas por senderos de algarrobos en busca del oso de anteojos." data-en="4-hour hike through carob tree trails in search of the spectacled bear.">Recorrido de 4 horas por senderos de algarrobos en busca del oso de anteojos.</p>
+            <span class="exp-card__time" data-es="4 hrs ·难度 Media" data-en="4 hrs · Medium difficulty">4 hrs ·难度 Media</span>
+          </div>
+        </a>
+
+        <a href="#visita" class="exp-card" data-idx="02">
+          <div class="exp-card__img" style="background-image: url('https://images.unsplash.com/photo-1486365227551-f3f90034a57c?w=1200&q=85')"></div>
+          <div class="exp-card__body">
+            <span class="exp-card__num">02</span>
+            <h3 data-es="Avistamiento de Aves" data-en="Birdwatching">Avistamiento de Aves</h3>
+            <p data-es="220+ especies registradas. Salida al amanecer con binoculares y guía ornitólogo." data-en="220+ species recorded. Sunrise tour with binoculars and ornithologist guide.">220+ especies registradas. Salida al amanecer con binoculares y guía ornitólogo.</p>
+            <span class="exp-card__time" data-es="3 hrs · Fácil" data-en="3 hrs · Easy">3 hrs · Fácil</span>
+          </div>
+        </a>
+
+        <a href="#visita" class="exp-card" data-idx="03">
+          <div class="exp-card__img" style="background-image: url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1200&q=85')"></div>
+          <div class="exp-card__body">
+            <span class="exp-card__num">03</span>
+            <h3 data-es="Fotografía Nocturna" data-en="Night Photography">Fotografía Nocturna</h3>
+            <p data-es="Captura el cielo estrellado del bosque seco. Salida en luna nueva." data-en="Capture the starry sky of the dry forest. New moon excursion.">Captura el cielo estrellado del bosque seco. Salida en luna nueva.</p>
+            <span class="exp-card__time" data-es="5 hrs ·难度 Media" data-en="5 hrs · Medium">5 hrs ·难度 Media</span>
+          </div>
+        </a>
+
+        <a href="#visita" class="exp-card" data-idx="04">
+          <div class="exp-card__img" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=85')"></div>
+          <div class="exp-card__body">
+            <span class="exp-card__num">04</span>
+            <h3 data-es="Atardecer en el Mirador" data-en="Sunset at the Viewpoint">Atardecer en el Mirador</h3>
+            <p data-es="Cóctel andino en el Cerro Chaparri mientras el sol se oculta sobre el valle." data-en="Andean cocktail at Cerro Chaparri as the sun sets over the valley.">Cóctel andino en el Cerro Chaparri mientras el sol se oculta sobre el valle.</p>
+            <span class="exp-card__time" data-es="2 hrs · Fácil" data-en="2 hrs · Easy">2 hrs · Fácil</span>
+          </div>
+        </a>
+
+        <a href="#visita" class="exp-card" data-idx="05">
+          <div class="exp-card__img" style="background-image: url('https://images.unsplash.com/photo-1559825481-12a05cc00344?w=1200&q=85')"></div>
+          <div class="exp-card__body">
+            <span class="exp-card__num">05</span>
+            <h3 data-es="Tour Paleontológico" data-en="Paleontological Tour">Tour Paleontológico</h3>
+            <p data-es="Conoce el yacimiento del Helicoprion. Fósiles de 250 millones de años." data-en="Visit the Helicoprion site. 250-million-year-old fossils.">Conoce el yacimiento del Helicoprion. Fósiles de 250 millones de años.</p>
+            <span class="exp-card__time" data-es="3 hrs · Fácil" data-en="3 hrs · Easy">3 hrs · Fácil</span>
+          </div>
+        </a>
+
+        <a href="#visita" class="exp-card" data-idx="06">
+          <div class="exp-card__img" style="background-image: url('https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=1200&q=85')"></div>
+          <div class="exp-card__body">
+            <span class="exp-card__num">06</span>
+            <h3 data-es="Programa Educativo" data-en="Educational Program">Programa Educativo</h3>
+            <p data-es="Talleres para colegios y universidades sobre conservación y ecología." data-en="Workshops for schools and universities on conservation and ecology.">Talleres para colegios y universidades sobre conservación y ecología.</p>
+            <span class="exp-card__time" data-es="Día completo" data-en="Full day">Día completo</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="galeria" id="galeria">
+      <div class="galeria__header">
+        <span class="eyebrow" data-es="04 · Galería" data-en="04 · Gallery">04 · Galería</span>
+        <h2 class="section-title">
+          <span data-es="Fragmentos del" data-en="Fragments of the">Fragmentos del</span>
+          <em data-es="paraíso" data-en="paradise">paraíso</em>
+        </h2>
+      </div>
+
+      <div class="galeria__filters" id="galeriaFilters">
+        <button class="filter is-active" data-filter="all" data-es="Todos" data-en="All">Todos</button>
+        <button class="filter" data-filter="fauna" data-es="Fauna" data-en="Wildlife">Fauna</button>
+        <button class="filter" data-filter="flora" data-es="Flora" data-en="Flora">Flora</button>
+        <button class="filter" data-filter="paisaje" data-es="Paisajes" data-en="Landscapes">Paisajes</button>
+        <button class="filter" data-filter="arqueologia" data-es="Arqueología" data-en="Archaeology">Arqueología</button>
+      </div>
+
+      <div class="galeria__grid" id="galeriaGrid">
+        <button class="g-item g-item--tall" data-cat="fauna" data-src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=1800&q=90" data-es="Oso de anteojos en su hábitat natural" data-en="Spectacled bear in its natural habitat">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=900&q=80')"></div>
+        </button>
+        <button class="g-item" data-cat="paisaje" data-src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1800&q=90" data-es="Bosque seco al amanecer" data-en="Dry forest at dawn">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&q=80')"></div>
+        </button>
+        <button class="g-item" data-cat="flora" data-src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1800&q=90" data-es="Algarrobo, árbol sagrado" data-en="Carob tree, sacred tree">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900&q=80')"></div>
+        </button>
+        <button class="g-item g-item--wide" data-cat="arqueologia" data-src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=1800&q=90" data-es="Fósil del Helicoprion" data-en="Helicoprion fossil">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1551434678-e076c223a692?w=900&q=80')"></div>
+        </button>
+        <button class="g-item" data-cat="fauna" data-src="https://images.unsplash.com/photo-1486365227551-f3f90034a57c?w=1800&q=90" data-es="Ave en vuelo" data-en="Bird in flight">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1486365227551-f3f90034a57c?w=900&q=80')"></div>
+        </button>
+        <button class="g-item g-item--tall" data-cat="paisaje" data-src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=1800&q=90" data-es="Vía láctea sobre el bosque seco" data-en="Milky Way over the dry forest">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?w=900&q=80')"></div>
+        </button>
+        <button class="g-item" data-cat="fauna" data-src="https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=1800&q=90" data-es="Ave rapaz en el cielo" data-en="Raptor bird in the sky">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=900&q=80')"></div>
+        </button>
+        <button class="g-item" data-cat="flora" data-src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1800&q=90" data-es="Detalle de cactus endémico" data-en="Endemic cactus detail">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=900&q=80')"></div>
+        </button>
+        <button class="g-item g-item--wide" data-cat="paisaje" data-src="https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=1800&q=90" data-es="Sendero entre algarrobos" data-en="Path between carob trees">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1551969014-7d2c4cddf0b6?w=900&q=80')"></div>
+        </button>
+        <button class="g-item" data-cat="fauna" data-src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=1800&q=90" data-es="Zorro costeño al atardecer" data-en="Sechuran fox at sunset">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=900&q=80')"></div>
+        </button>
+        <button class="g-item" data-cat="arqueologia" data-src="https://images.unsplash.com/photo-1573152958734-1922c188fba3?w=1800&q=90" data-es="Formaciones rocosas milenarias" data-en="Millenary rock formations">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1573152958734-1922c188fba3?w=900&q=80')"></div>
+        </button>
+        <button class="g-item g-item--tall" data-cat="paisaje" data-src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1800&q=90" data-es="Cerro al amanecer" data-en="Hill at dawn">
+          <div class="g-item__img" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=80')"></div>
+        </button>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" aria-label="Cerrar">×</button>
+      <button class="lightbox__nav lightbox__nav--prev" aria-label="Anterior">←</button>
+      <button class="lightbox__nav lightbox__nav--next" aria-label="Siguiente">→</button>
+      <div class="lightbox__content">
+        <img id="lightboxImg" src="" alt="" />
+        <p class="lightbox__caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+
+    <section class="timeline" id="timeline">
+      <div class="timeline__header">
+        <span class="eyebrow" data-es="05 · Línea de Tiempo" data-en="05 · Timeline">05 · Línea de Tiempo</span>
+        <h2 class="section-title">
+          <span data-es="Décadas de" data-en="Decades of">Décadas de</span>
+          <em data-es="compromiso" data-en="commitment">compromiso</em>
+        </h2>
+      </div>
+
+      <div class="timeline__track" id="timelineTrack">
+        <div class="tl-item" data-year="1985">
+          <span class="tl-item__year">1985</span>
+          <h4 data-es="Primer registro" data-en="First record">Primer registro</h4>
+          <p data-es="Avistamiento del último oso de anteojos en la zona de Chaparri." data-en="Sighting of the last spectacled bear in the Chaparri area.">Avistamiento del último oso de anteojos en la zona de Chaparri.</p>
+        </div>
+        <div class="tl-item" data-year="1999">
+          <span class="tl-item__year">1999</span>
+          <h4 data-es="Descubrimiento" data-en="Discovery">Descubrimiento</h4>
+          <p data-es="Hallazgo del fósil de Helicoprion: 250 millones de años de historia." data-en="Discovery of the Helicoprion fossil: 250 million years of history.">Hallazgo del fósil de Helicoprion: 250 millones de años de historia.</p>
+        </div>
+        <div class="tl-item" data-year="2001">
+          <span class="tl-item__year">2001</span>
+          <h4 data-es="Fundación" data-en="Foundation">Fundación</h4>
+          <p data-es="Oswaldo Olivas funda la Reserva Ecológica de Chaparri." data-en="Oswaldo Olivas founds the Chaparri Ecological Reserve.">Oswaldo Olivas funda la Reserva Ecológica de Chaparri.</p>
+        </div>
+        <div class="tl-item" data-year="2003">
+          <span class="tl-item__year">2003</span>
+          <h4 data-es="Educación" data-en="Education">Educación</h4>
+          <p data-es="Primer programa de educación ambiental para comunidades." data-en="First environmental education program for communities.">Primer programa de educación ambiental para comunidades.</p>
+        </div>
+        <div class="tl-item" data-year="2010">
+          <span class="tl-item__year">2010</span>
+          <h4 data-es="Reconocimiento" data-en="Recognition">Reconocimiento</h4>
+          <p data-es="Chaparri es reconocida como Área de Conservación Privada." data-en="Chaparri is recognized as a Private Conservation Area.">Chaparri es reconocida como Área de Conservación Privada.</p>
+        </div>
+        <div class="tl-item" data-year="2018">
+          <span class="tl-item__year">2018</span>
+          <h4 data-es="Récord" data-en="Record">Récord</h4>
+          <p data-es="Más de 12,000 visitantes anuales. Récord histórico." data-en="More than 12,000 annual visitors. Historic record.">Más de 12,000 visitantes anuales. Récord histórico.</p>
+        </div>
+        <div class="tl-item" data-year="2024">
+          <span class="tl-item__year">2024</span>
+          <h4 data-es="Hoy" data-en="Today">Hoy</h4>
+          <p data-es="40 años de conservación. Más de 800 guan blanco en libertad." data-en="40 years of conservation. More than 800 white-winged guans in the wild.">40 años de conservación. Más de 800 guan blanco en libertad.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mapa" id="mapa">
+      <div class="mapa__header">
+        <span class="eyebrow" data-es="06 · Mapa Interactivo" data-en="06 · Interactive Map">06 · Mapa Interactivo</span>
+        <h2 class="section-title">
+          <span data-es="Explora el" data-en="Explore the">Explora el</span>
+          <em data-es="territorio" data-en="territory">territorio</em>
+        </h2>
+        <p class="section-intro" data-es="Haz clic en los puntos para descubrir los puntos de interés, senderos y zonas emblemáticas de la reserva."
+           data-en="Click on the points to discover the points of interest, trails, and emblematic areas of the reserve.">
+          Haz clic en los puntos para descubrir los puntos de interés, senderos y zonas emblemáticas de la reserva.
+        </p>
+      </div>
+
+      <div class="mapa__container">
+        <div class="mapa__map" id="mapaMap">
+          <iframe
+            class="mapa__iframe"
+            src="https://www.google.com/maps?q=Reserva+Ecologica+de+Chaparri,+Chongoyape,+Lambayeque,+Peru&hl=es&z=13&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Reserva Ecológica de Chaparri - Google Maps">
+          </iframe>
+          <a class="mapa__external" href="https://www.google.com/maps/place/Reserva+Ecol%C3%B3gica+de+Chaparri/" target="_blank" rel="noopener" data-es="Abrir en Google Maps" data-en="Open in Google Maps">Abrir en Google Maps
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+
+        <div class="mapa__sidebar">
+          <h3 data-es="Puntos de Interés" data-en="Points of Interest">Puntos de Interés</h3>
+          <ul class="mapa__list" id="mapaList">
+            <li data-id="mirador" data-coords="-6.6247,-79.3847">
+              <span class="mapa__list-num">01</span>
+              <div>
+                <strong data-es="Mirador Principal" data-en="Main Viewpoint">Mirador Principal</strong>
+                <small data-es="Vista 360° del valle" data-en="360° view of the valley">Vista 360° del valle</small>
+              </div>
+            </li>
+            <li data-id="oso" data-coords="-6.6189,-79.3756">
+              <span class="mapa__list-num">02</span>
+              <div>
+                <strong data-es="Sendero del Oso" data-en="Bear Trail">Sendero del Oso</strong>
+                <small data-es="Hábitat del oso andino" data-en="Andean bear habitat">Hábitat del oso andino</small>
+              </div>
+            </li>
+            <li data-id="guan" data-coords="-6.6311,-79.3902">
+              <span class="mapa__list-num">03</span>
+              <div>
+                <strong data-es="Reserva del Guan" data-en="Guan Reserve">Reserva del Guan</strong>
+                <small data-es="Zona de avistamiento" data-en="Viewing area">Zona de avistamiento</small>
+              </div>
+            </li>
+            <li data-id="helicoprion" data-coords="-6.6098,-79.4112">
+              <span class="mapa__list-num">04</span>
+              <div>
+                <strong data-es="Yacimiento Helicoprion" data-en="Helicoprion Site">Yacimiento Helicoprion</strong>
+                <small data-es="Fósiles de 250 Ma" data-en="250 My fossils">Fósiles de 250 Ma</small>
+              </div>
+            </li>
+            <li data-id="centro" data-coords="-6.6247,-79.3847">
+              <span class="mapa__list-num">05</span>
+              <div>
+                <strong data-es="Centro de Visitantes" data-en="Visitor Center">Centro de Visitantes</strong>
+                <small data-es="Recepción y museo" data-en="Reception and museum">Recepción y museo</small>
+              </div>
+            </li>
+            <li data-id="camping" data-coords="-6.6402,-79.3689">
+              <span class="mapa__list-num">06</span>
+              <div>
+                <strong data-es="Zona de Camping" data-en="Camping Area">Zona de Camping</strong>
+                <small data-es="Acampe bajo las estrellas" data-en="Camp under the stars">Acampe bajo las estrellas</small>
+              </div>
+            </li>
+          </ul>
+          <p class="mapa__note" data-es="Coordenadas: 6°37′29″S 79°23′05″O · Chongoyape, Lambayeque" data-en="Coordinates: 6°37′29″S 79°23′05″W · Chongoyape, Lambayeque">Coordenadas: 6°37′29″S 79°23′05″O · Chongoyape, Lambayeque</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="visita" id="visita">
+      <div class="visita__header">
+        <span class="eyebrow" data-es="07 · Cómo Visitar" data-en="07 · How to Visit">07 · Cómo Visitar</span>
+        <h2 class="section-title">
+          <span data-es="Tu próxima" data-en="Your next">Tu próxima</span>
+          <em data-es="aventura empieza aquí" data-en="adventure starts here">aventura empieza aquí</em>
+        </h2>
+      </div>
+
+      <div class="visita__grid">
+        <div class="visita__card">
+          <div class="visita__icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4 L16 28 M4 16 L28 16 M8 8 L24 24 M24 8 L8 24"/></svg>
+          </div>
+          <h3 data-es="Ubicación" data-en="Location">Ubicación</h3>
+          <p data-es="Caserío de Chaparri, Chongoyape, Lambayeque, Perú" data-en="Chaparri Village, Chongoyape, Lambayeque, Peru">Caserío de Chaparri, Chongoyape, Lambayeque, Perú</p>
+          <small data-es="A 90 min de Chiclayo" data-en="90 min from Chiclayo">A 90 min de Chiclayo</small>
+        </div>
+
+        <div class="visita__card">
+          <div class="visita__icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><circle cx="16" cy="16" r="12"/><path d="M16 8v8l5 3"/></svg>
+          </div>
+          <h3 data-es="Mejor Época" data-en="Best Season">Mejor Época</h3>
+          <p data-es="Mayo a octubre" data-es-text data-en="May to October" data-en-text data-en="May to October">Mayo a octubre</p>
+          <small data-es="Temporada seca · Cielos despejados" data-en="Dry season · Clear skies">Temporada seca · Cielos despejados</small>
+        </div>
+
+        <div class="visita__card">
+          <div class="visita__icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h20v16H6zM10 12V6h12v6M12 18h8"/></svg>
+          </div>
+          <h3 data-es="Qué Llevar" data-en="What to Bring">Qué Llevar</h3>
+          <p data-es="Ropa ligera, gorra, protector solar, binoculares" data-en="Light clothing, hat, sunscreen, binoculars">Ropa ligera, gorra, protector solar, binoculares</p>
+          <small data-es="Cámara con zoom recomendada" data-en="Zoom camera recommended">Cámara con zoom recomendada</small>
+        </div>
+
+        <div class="visita__card">
+          <div class="visita__icon">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h24v18H4zM4 12l4-6h16l4 6M12 18h8"/></svg>
+          </div>
+          <h3 data-es="Tarifas" data-en="Rates">Tarifas</h3>
+          <p data-es="Desde S/ 35 por persona" data-en="From S/ 35 per person">Desde S/ 35 por persona</p>
+          <small data-es="Paquetes grupales disponibles" data-en="Group packages available">Paquetes grupales disponibles</small>
+        </div>
+      </div>
+
+      <div class="visita__form">
+        <h3 data-es="Reserva tu experiencia" data-en="Book your experience">Reserva tu experiencia</h3>
+        <form id="reservaForm" novalidate>
+          <div class="form-row">
+            <label>
+              <span data-es="Nombre completo" data-en="Full name">Nombre completo</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span data-es="Email" data-en="Email">Email</span>
+              <input type="email" name="email" required />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              <span data-es="Fecha" data-en="Date">Fecha</span>
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              <span data-es="Personas" data-en="People">Personas</span>
+              <select name="people" required>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3-5">3-5</option>
+                <option value="6+">6+</option>
+              </select>
+            </label>
+            <label>
+              <span data-es="Experiencia" data-en="Experience">Experiencia</span>
+              <select name="exp">
+                <option data-es="Trekking del Oso" data-en="Bear Trek">Trekking del Oso</option>
+                <option data-es="Avistamiento de Aves" data-en="Birdwatching">Avistamiento de Aves</option>
+                <option data-es="Atardecer en el Mirador" data-en="Sunset at the Viewpoint">Atardecer en el Mirador</option>
+                <option data-es="Tour Paleontológico" data-en="Paleontological Tour">Tour Paleontológico</option>
+                <option data-es="Fotografía Nocturna" data-en="Night Photography">Fotografía Nocturna</option>
+              </select>
+            </label>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">
+            <span data-es="Solicitar reserva" data-en="Request booking">Solicitar reserva</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <section class="conservacion" id="conservacion">
+      <div class="conservacion__bg"></div>
+      <div class="conservacion__inner">
+        <span class="eyebrow eyebrow--light" data-es="08 · Conservación" data-en="08 · Conservation">08 · Conservación</span>
+        <h2 class="section-title section-title--light">
+          <span data-es="Sé parte del" data-en="Be part of the">Sé parte del</span>
+          <em data-es="cambio" data-en="change">cambio</em>
+        </h2>
+        <p data-es="Cada visita a Chaparri contribuye directamente a los programas de conservación del oso de anteojos, el guan blanco y la protección del bosque seco. Tu apoyo mantiene viva esta historia."
+           data-en="Every visit to Chaparri directly contributes to the conservation programs for the spectacled bear, the white-winged guan, and the protection of the dry forest. Your support keeps this story alive.">
+          Cada visita a Chaparri contribuye directamente a los programas de conservación del oso de anteojos, el guan blanco y la protección del bosque seco. Tu apoyo mantiene viva esta historia.
+        </p>
+
+        <div class="conservacion__actions">
+          <a href="#" class="btn btn--primary">
+            <span data-es="Donar ahora" data-en="Donate now">Donar ahora</span>
+          </a>
+          <a href="#" class="btn btn--ghost btn--ghost-light">
+            <span data-es="Apadrina una especie" data-en="Sponsor a species">Apadrina una especie</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="nav__logo">
+          <svg viewBox="0 0 100 100"><path d="M30 70 L50 25 L70 70 Z" fill="currentColor"/><circle cx="50" cy="55" r="5" fill="var(--cream)"/></svg>
+          <span>CHAPARRI</span>
+        </a>
+        <p data-es="Reserva Ecológica privada dedicada a la conservación del bosque seco ecuatorial y su biodiversidad, en el corazón de Lambayeque, Perú."
+           data-en="A private ecological reserve dedicated to the conservation of the equatorial dry forest and its biodiversity, in the heart of Lambayeque, Peru.">
+          Reserva Ecológica privada dedicada a la conservación del bosque seco ecuatorial y su biodiversidad, en el corazón de Lambayeque, Perú.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-es="Explorar" data-en="Explore">Explorar</h4>
+        <a href="#reserva" data-es="La Reserva" data-en="The Reserve">La Reserva</a>
+        <a href="#biodiversidad" data-es="Biodiversidad" data-en="Wildlife">Biodiversidad</a>
+        <a href="#experiencias" data-es="Experiencias" data-en="Experiences">Experiencias</a>
+        <a href="#galeria" data-es="Galería" data-en="Gallery">Galería</a>
+        <a href="#mapa" data-es="Mapa" data-en="Map">Mapa</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-es="Visitar" data-en="Visit">Visitar</h4>
+        <a href="#visita" data-es="Cómo llegar" data-en="How to get there">Cómo llegar</a>
+        <a href="#visita" data-es="Tarifas" data-en="Rates">Tarifas</a>
+        <a href="#visita" data-es="Reservas" data-en="Bookings">Reservas</a>
+        <a href="#" data-es="Preguntas frecuentes" data-en="FAQ">Preguntas frecuentes</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-es="Contacto" data-en="Contact">Contacto</h4>
+        <a href="mailto:info@chaparri.pe">info@chaparri.pe</a>
+        <a href="tel:+51741234567">+51 74 123 4567</a>
+        <a href="#" data-es="Facebook" data-en="Facebook">Facebook</a>
+        <a href="#" data-es="Instagram" data-en="Instagram">Instagram</a>
+        <a href="#" data-es="YouTube" data-en="YouTube">YouTube</a>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-es="Newsletter" data-en="Newsletter">Newsletter</h4>
+        <p data-es="Recibe noticias de la reserva." data-en="Receive news from the reserve.">Recibe noticias de la reserva.</p>
+        <form class="footer__newsletter">
+          <input type="email" placeholder="tu@email.com" />
+          <button type="submit" aria-label="Suscribirse">→</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© 2024 Chaparri · <span data-es="Todos los derechos reservados" data-en="All rights reserved">Todos los derechos reservados</span></p>
+      <p data-es="Hecho con 🌿 en Lambayeque" data-en="Made with 🌿 in Lambayeque">Hecho con 🌿 en Lambayeque</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <script src="assets/js/lang.js"></script>
+  <script src="assets/js/cursor.js"></script>
+  <script src="assets/js/scroll.js"></script>
+  <script src="assets/js/gallery.js"></script>
+  <script src="assets/js/map.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

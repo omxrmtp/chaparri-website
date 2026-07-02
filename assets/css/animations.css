@@ -1,0 +1,33 @@
+.reveal{opacity:0;transform:translateY(40px);transition:opacity 0.9s var(--ease-out),transform 0.9s var(--ease-out)}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+
+.reveal-line{overflow:hidden;display:block}
+.reveal-line>*{display:inline-block;transform:translateY(110%);transition:transform 0.9s var(--ease-out)}
+.is-visible .reveal-line>*{transform:translateY(0)}
+
+.fade-in{opacity:0;transition:opacity 1.2s var(--ease-out)}
+.fade-in.is-visible{opacity:1}
+
+.scale-in{opacity:0;transform:scale(0.9);transition:opacity 0.9s var(--ease-out),transform 0.9s var(--ease-out)}
+.scale-in.is-visible{opacity:1;transform:scale(1)}
+
+.slide-left{opacity:0;transform:translateX(60px);transition:opacity 0.9s var(--ease-out),transform 0.9s var(--ease-out)}
+.slide-left.is-visible{opacity:1;transform:translateX(0)}
+
+.slide-right{opacity:0;transform:translateX(-60px);transition:opacity 0.9s var(--ease-out),transform 0.9s var(--ease-out)}
+.slide-right.is-visible{opacity:1;transform:translateX(0)}
+
+.stagger>*{opacity:0;transform:translateY(30px)}
+.stagger.is-visible>*{animation:staggerIn 0.8s var(--ease-out) forwards}
+.stagger.is-visible>*:nth-child(1){animation-delay:0.05s}
+.stagger.is-visible>*:nth-child(2){animation-delay:0.15s}
+.stagger.is-visible>*:nth-child(3){animation-delay:0.25s}
+.stagger.is-visible>*:nth-child(4){animation-delay:0.35s}
+.stagger.is-visible>*:nth-child(5){animation-delay:0.45s}
+.stagger.is-visible>*:nth-child(6){animation-delay:0.55s}
+@keyframes staggerIn{to{opacity:1;transform:translateY(0)}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:0.01ms !important;animation-iteration-count:1 !important;transition-duration:0.01ms !important}
+  .reveal,.fade-in,.scale-in,.slide-left,.slide-right{opacity:1;transform:none}
+}

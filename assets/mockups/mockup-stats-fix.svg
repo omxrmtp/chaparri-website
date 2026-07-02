@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 600" width="1920" height="600">
+  <defs>
+    <linearGradient id="statsBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2A1F18"/>
+      <stop offset="100%" stop-color="#3E2C1C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="600" fill="url(#statsBg)"/>
+
+  <g opacity="0.15" fill="#C8A464">
+    <circle cx="200" cy="500" r="120"/>
+    <circle cx="1700" cy="100" r="100"/>
+  </g>
+
+  <g font-family="Fraunces, Georgia, serif" font-weight="300" fill="#C8A464" letter-spacing="-2">
+    <g transform="translate(280,300)">
+      <text font-size="100">7,000+</text>
+      <text y="60" font-size="48" fill="rgba(200,164,100,0.75)">ha</text>
+    </g>
+    <g transform="translate(680,300)">
+      <text font-size="100">220+</text>
+    </g>
+    <g transform="translate(980,300)">
+      <text font-size="100">40+</text>
+      <text y="60" font-size="48" fill="rgba(200,164,100,0.75)">años</text>
+    </g>
+    <g transform="translate(1380,300)">
+      <text font-size="100">85+</text>
+    </g>
+  </g>
+
+  <g font-family="Inter, sans-serif" font-size="14" font-weight="500" letter-spacing="3" fill="rgba(244,232,216,0.7)">
+    <text x="280" y="420" data-es="HECTÁREAS PROTEGIDAS" data-en="PROTECTED HECTARES">HECTÁREAS PROTEGIDAS</text>
+    <text x="680" y="420" data-es="ESPECIES DE FAUNA" data-en="WILDLIFE SPECIES">ESPECIES DE FAUNA</text>
+    <text x="980" y="420" data-es="DE CONSERVACIÓN" data-en="OF CONSERVATION">DE CONSERVACIÓN</text>
+    <text x="1380" y="420" data-es="ESPECIES ENDÉMICAS" data-en="ENDEMIC SPECIES">ESPECIES ENDÉMICAS</text>
+  </g>
+
+  <line x1="220" y1="180" x2="220" y2="420" stroke="rgba(244,232,216,0.15)"/>
+  <line x1="640" y1="180" x2="640" y2="420" stroke="rgba(244,232,216,0.15)"/>
+  <line x1="940" y1="180" x2="940" y2="420" stroke="rgba(244,232,216,0.15)"/>
+  <line x1="1340" y1="180" x2="1340" y2="420" stroke="rgba(244,232,216,0.15)"/>
+
+  <g transform="translate(30,30)">
+    <text font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#C8A464" letter-spacing="2">BUG FIX · STATS NO WRAP · 1920×600</text>
+  </g>
+</svg>

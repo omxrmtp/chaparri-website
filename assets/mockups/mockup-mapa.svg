@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <defs>
+    <linearGradient id="mapBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8D4A8"/>
+      <stop offset="100%" stop-color="#C8A464"/>
+    </linearGradient>
+    <pattern id="topo" patternUnits="userSpaceOnUse" width="30" height="30">
+      <path d="M 0 15 Q 7 10 15 15 T 30 15" fill="none" stroke="rgba(94,107,63,0.15)" stroke-width="0.6"/>
+    </pattern>
+    <linearGradient id="mapReal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D4C8A8"/>
+      <stop offset="50%" stop-color="#A89B70"/>
+      <stop offset="100%" stop-color="#8B6F47"/>
+    </linearGradient>
+    <pattern id="gmap" patternUnits="userSpaceOnUse" width="60" height="60">
+      <path d="M 0 30 L 60 30 M 30 0 L 30 60" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect width="1920" height="1080" fill="#FBF5EA"/>
+
+  <g transform="translate(0,80)">
+    <text x="960" y="0" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#8B4513" letter-spacing="3" text-anchor="middle">06 · MAPA INTERACTIVO · GOOGLE MAPS</text>
+    <text x="960" y="100" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#3E2C1C" text-anchor="middle">Explora el</text>
+    <text x="960" y="180" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#8B4513" text-anchor="middle">territorio</text>
+    <text x="960" y="240" font-family="Inter, sans-serif" font-size="16" fill="#6B5532" text-anchor="middle">Mapa interactivo de Google Maps con la ubicación real de la reserva y los puntos de interés.</text>
+  </g>
+
+  <g transform="translate(120,440)">
+    <rect width="1240" height="540" rx="12" fill="url(#mapReal)"/>
+    <rect width="1240" height="540" rx="12" fill="url(#gmap)"/>
+
+    <g opacity="0.5" fill="#5C6B3F">
+      <path d="M 200 300 Q 400 250 600 280 T 1000 290 L 1100 320 L 1080 380 L 800 360 L 600 380 L 400 360 L 200 380 Z" opacity="0.4"/>
+      <ellipse cx="600" cy="260" rx="200" ry="60" opacity="0.3"/>
+    </g>
+    <g opacity="0.6">
+      <path d="M 0 420 L 1240 420" stroke="#5C6B3F" stroke-width="3" opacity="0.3"/>
+      <path d="M 300 0 L 300 540" stroke="#5C6B3F" stroke-width="2" opacity="0.2"/>
+    </g>
+    <g fill="#FFFFFF" opacity="0.5" font-family="Inter, sans-serif" font-size="9">
+      <text x="20" y="20">Chaparri</text>
+      <text x="20" y="60">Chongoyape</text>
+      <text x="900" y="500">Lambayeque</text>
+    </g>
+
+    <g transform="translate(620,290)">
+      <ellipse cx="0" cy="0" rx="14" ry="32" fill="#C8A464" opacity="0.7"/>
+      <ellipse cx="0" cy="-2" rx="10" ry="24" fill="#8B4513"/>
+      <circle cx="0" cy="-12" r="6" fill="#3E2C1C"/>
+    </g>
+
+    <g transform="translate(720,250)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#C8A464" stroke-width="2" opacity="0.4"/>
+      <circle cx="0" cy="0" r="9" fill="#C8A464"/>
+      <circle cx="0" cy="0" r="3" fill="#3E2C1C"/>
+    </g>
+    <g transform="translate(480,340)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#C8A464" stroke-width="2" opacity="0.4"/>
+      <circle cx="0" cy="0" r="9" fill="#C8A464"/>
+      <circle cx="0" cy="0" r="3" fill="#3E2C1C"/>
+    </g>
+    <g transform="translate(820,360)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#C8A464" stroke-width="2" opacity="0.4"/>
+      <circle cx="0" cy="0" r="9" fill="#C8A464"/>
+      <circle cx="0" cy="0" r="3" fill="#3E2C1C"/>
+    </g>
+    <g transform="translate(380,180)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#C8A464" stroke-width="2" opacity="0.4"/>
+      <circle cx="0" cy="0" r="9" fill="#C8A464"/>
+      <circle cx="0" cy="0" r="3" fill="#3E2C1C"/>
+    </g>
+    <g transform="translate(940,420)">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#C8A464" stroke-width="2" opacity="0.4"/>
+      <circle cx="0" cy="0" r="9" fill="#C8A464"/>
+      <circle cx="0" cy="0" r="3" fill="#3E2C1C"/>
+    </g>
+
+    <g transform="translate(20,500)" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="10" font-weight="500">
+      <rect x="0" y="-20" width="80" height="26" rx="3" fill="rgba(0,0,0,0.4)"/>
+      <text x="10" y="-2" fill="#FFFFFF">Leaf</text>
+      <text x="50" y="-2" fill="#FFFFFF">+ −</text>
+    </g>
+    <g transform="translate(1180,30)">
+      <rect width="40" height="40" rx="50" fill="rgba(255,255,255,0.9)"/>
+      <text x="20" y="25" font-family="Inter, sans-serif" font-size="16" fill="#3E2C1C" text-anchor="middle">⊙</text>
+    </g>
+    <text x="20" y="525" font-family="Inter, sans-serif" font-size="10" fill="#FFFFFF" opacity="0.8">© 2024 Google · Datos del mapa ©2024</text>
+
+    <g transform="translate(1000,30)">
+      <rect width="220" height="40" rx="20" fill="#3E2C1C" filter="url(#shadow)"/>
+      <text x="22" y="25" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#F4E8D8">Abrir en Google Maps</text>
+      <g transform="translate(195,20)" stroke="#F4E8D8" stroke-width="1.5" fill="none">
+        <path d="M0 0 L 8 0 M5 -3 L 8 0 L 5 3"/>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(1380,440)">
+    <rect width="420" height="540" rx="12" fill="#FFFFFF" stroke="rgba(62,44,28,0.08)"/>
+    <text x="24" y="44" font-family="Fraunces, Georgia, serif" font-size="22" fill="#3E2C1C">Puntos de Interés</text>
+    <line x1="24" y1="64" x2="396" y2="64" stroke="rgba(62,44,28,0.1)"/>
+    <g font-family="Inter, sans-serif" font-size="13" fill="#3E2C1C">
+      <g transform="translate(20,90)">
+        <rect width="380" height="60" rx="8" fill="rgba(200,164,100,0.15)" stroke="#C8A464"/>
+        <text font-weight="600" fill="#8B4513">01</text>
+        <text x="32" font-weight="500">Mirador Principal</text>
+        <text x="32" y="20" font-size="11" fill="#6B5532">Vista 360° del valle</text>
+      </g>
+      <g transform="translate(20,170)">
+        <text font-weight="600" fill="#8B4513">02</text>
+        <text x="32" font-weight="500">Sendero del Oso</text>
+        <text x="32" y="20" font-size="11" fill="#6B5532">Hábitat del oso andino</text>
+      </g>
+      <g transform="translate(20,240)">
+        <text font-weight="600" fill="#8B4513">03</text>
+        <text x="32" font-weight="500">Reserva del Guan</text>
+        <text x="32" y="20" font-size="11" fill="#6B5532">Zona de avistamiento</text>
+      </g>
+      <g transform="translate(20,310)">
+        <text font-weight="600" fill="#8B4513">04</text>
+        <text x="32" font-weight="500">Yacimiento Helicoprion</text>
+        <text x="32" y="20" font-size="11" fill="#6B5532">Fósiles de 250 Ma</text>
+      </g>
+      <g transform="translate(20,380)">
+        <text font-weight="600" fill="#8B4513">05</text>
+        <text x="32" font-weight="500">Centro de Visitantes</text>
+        <text x="32" y="20" font-size="11" fill="#6B5532">Recepción y museo</text>
+      </g>
+      <g transform="translate(20,450)">
+        <text font-weight="600" fill="#8B4513">06</text>
+        <text x="32" font-weight="500">Zona de Camping</text>
+        <text x="32" y="20" font-size="11" fill="#6B5532">Acampe bajo las estrellas</text>
+      </g>
+    </g>
+    <line x1="24" y1="475" x2="396" y2="475" stroke="rgba(62,44,28,0.1)"/>
+    <text x="24" y="500" font-family="Inter, sans-serif" font-size="11" fill="#6B5532" font-style="italic">Coordenadas: 6°37′29″S 79°23′05″O</text>
+    <text x="24" y="518" font-family="Inter, sans-serif" font-size="11" fill="#6B5532" font-style="italic">Chongoyape, Lambayeque</text>
+  </g>
+
+  <g transform="translate(30,30)">
+    <text font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#C8A464" letter-spacing="2">MOCKUP · MAPA GOOGLE · 1920×1080</text>
+  </g>
+</svg>

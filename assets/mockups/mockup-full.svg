@@ -1,0 +1,401 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 9000" width="1200" height="9000" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3E2C1C"/>
+      <stop offset="100%" stop-color="#1F1611"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5C6B3F"/>
+      <stop offset="100%" stop-color="#3D4A2A"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B6F47"/>
+      <stop offset="100%" stop-color="#3E2C1C"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FBF5EA"/>
+      <stop offset="100%" stop-color="#F4E8D8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="9000" fill="#F4E8D8"/>
+
+  <g>
+    <rect width="1200" height="900" fill="url(#g1)"/>
+    <rect width="1200" height="900" fill="rgba(62,44,28,0.5)"/>
+    <g opacity="0.3" fill="#3E2C1C">
+      <path d="M0 700 Q 200 670 400 700 T 800 690 T 1200 700 L 1200 900 L 0 900 Z"/>
+      <path d="M0 750 Q 300 720 600 750 T 1000 740 T 1200 750 L 1200 900 L 0 900 Z" fill="#1F1611"/>
+    </g>
+    <g transform="translate(80,180)" fill="#F4E8D8" font-family="Fraunces, Georgia, serif" font-weight="300">
+      <line x1="0" y1="-15" x2="40" y2="-15" stroke="#C8A464" stroke-width="1"/>
+      <text x="55" y="-10" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="3">RESERVA ECOLÓGICA · LAMBAYEQUE</text>
+      <text x="0" y="100" font-size="100" letter-spacing="-2">Donde el</text>
+      <text x="0" y="210" font-size="100" font-style="italic" fill="#C8A464">desierto</text>
+      <text x="0" y="320" font-size="100">cobra vida</text>
+    </g>
+    <g transform="translate(80,560)">
+      <rect width="180" height="48" rx="24" fill="#3E2C1C"/>
+      <text x="90" y="30" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#F4E8D8" text-anchor="middle">Explorar la reserva</text>
+    </g>
+    <g transform="translate(0,860)">
+      <rect width="1200" height="40" fill="rgba(31,22,17,0.6)"/>
+      <text x="100" y="26" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="14" font-weight="300" fill="#F4E8D8">Oso de Anteojos · Guan Blanco · Cóndor Andino · Bosque Seco · Conservación</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,900)">
+    <rect width="1200" height="280" fill="#3E2C1C"/>
+    <g fill="#C8A464" font-family="Fraunces, Georgia, serif" font-size="72" font-weight="300" text-anchor="middle">
+      <text x="200" y="160">7,000+</text>
+      <text x="500" y="160">220+</text>
+      <text x="800" y="160">40+ años</text>
+      <text x="1080" y="160">85+</text>
+    </g>
+    <g fill="rgba(244,232,216,0.7)" font-family="Inter, sans-serif" font-size="11" font-weight="500" text-anchor="middle" letter-spacing="2">
+      <text x="200" y="200">HECTÁREAS</text>
+      <text x="500" y="200">ESPECIES FAUNA</text>
+      <text x="800" y="200">CONSERVACIÓN</text>
+      <text x="1080" y="200">ENDÉMICAS</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,1180)">
+    <rect width="1200" height="900" fill="#FBF5EA"/>
+    <g transform="translate(80,100)">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#8B4513" letter-spacing="3">01 · LA RESERVA</text>
+      <text y="80" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#3E2C1C">Una historia de</text>
+      <text y="160" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#8B4513">pasión y paleontología</text>
+    </g>
+    <g transform="translate(80,420)">
+      <text font-family="Inter, sans-serif" font-size="18" font-weight="400" fill="#6B5532">Chaparri es mucho más que una reserva: es el sueño cumplido de un</text>
+      <text y="30" font-family="Inter, sans-serif" font-size="18" font-weight="400" fill="#6B5532">visionario que convirtió un desierto en un refugio para la vida silvestre.</text>
+      <text y="80" font-family="Inter, sans-serif" font-size="18" font-weight="400" fill="#6B5532">Fundada en 2001 por el ingeniero Oswaldo Olivas, la reserva nació con</text>
+      <text y="110" font-family="Inter, sans-serif" font-size="18" font-weight="400" fill="#6B5532">la misión de proteger el bosque seco ecuatorial y su biodiversidad.</text>
+    </g>
+    <g transform="translate(640,420)">
+      <rect width="480" height="380" rx="8" fill="url(#g2)"/>
+      <rect x="600" y="180" width="180" height="60" rx="6" fill="#8B4513"/>
+      <text x="690" y="220" font-family="Fraunces, Georgia, serif" font-size="28" font-weight="600" fill="#F4E8D8" text-anchor="middle">2001</text>
+    </g>
+    <g transform="translate(80,720)">
+      <rect x="0" y="0" width="500" height="100" fill="rgba(200,164,100,0.15)"/>
+      <rect x="0" y="0" width="3" height="100" fill="#8B4513"/>
+      <text x="20" y="40" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="20" font-weight="300" fill="#3E2C1C">"No se puede amar lo que no se conoce,"</text>
+      <text x="20" y="68" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="20" font-weight="300" fill="#3E2C1C">"y no se puede proteger lo que no se ama."</text>
+      <text x="20" y="92" font-family="Inter, sans-serif" font-size="12" fill="#8B4513" font-weight="500">— Oswaldo Olivas, Fundador</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,2080)">
+    <rect width="1200" height="900" fill="#1F1611"/>
+    <g transform="translate(600,150)" text-anchor="middle">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="3">02 · BIODIVERSIDAD</text>
+      <text y="100" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#F4E8D8">Habitantes del</text>
+      <text y="180" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#C8A464">bosque seco</text>
+    </g>
+    <g transform="translate(80,500)">
+      <g>
+        <rect width="220" height="360" rx="10" fill="url(#g2)"/>
+        <rect width="220" height="200" rx="10" fill="#3D4A2A" opacity="0.6"/>
+        <rect x="15" y="220" width="70" height="18" rx="9" fill="#8B4513"/>
+        <text x="50" y="232" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#F4E8D8" text-anchor="middle" letter-spacing="1">EN PELIGRO</text>
+        <text x="15" y="270" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F4E8D8">Oso de Anteojos</text>
+        <text x="15" y="290" font-family="Inter, sans-serif" font-size="11" font-style="italic" fill="#C8A464">Tremarctos ornatus</text>
+      </g>
+      <g transform="translate(255,0)">
+        <rect width="220" height="380" rx="10" fill="url(#g3)"/>
+        <rect width="220" height="210" rx="10" fill="#6B5532" opacity="0.7"/>
+        <rect x="15" y="230" width="100" height="18" rx="9" fill="#8B4513"/>
+        <text x="65" y="242" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#F4E8D8" text-anchor="middle" letter-spacing="1">PELIGRO CRÍTICO</text>
+        <text x="15" y="280" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F4E8D8">Guan Blanco</text>
+        <text x="15" y="300" font-family="Inter, sans-serif" font-size="11" font-style="italic" fill="#C8A464">Penelope albipennis</text>
+      </g>
+      <g transform="translate(510,10)">
+        <rect width="220" height="360" rx="10" fill="url(#g2)"/>
+        <rect width="220" height="200" rx="10" fill="#5C6B3F" opacity="0.6"/>
+        <rect x="15" y="220" width="65" height="18" rx="9" fill="#8B4513"/>
+        <text x="47" y="232" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#F4E8D8" text-anchor="middle" letter-spacing="1">VULNERABLE</text>
+        <text x="15" y="270" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F4E8D8">Cóndor Andino</text>
+        <text x="15" y="290" font-family="Inter, sans-serif" font-size="11" font-style="italic" fill="#C8A464">Vultur gryphus</text>
+      </g>
+      <g transform="translate(765,0)" opacity="0.5">
+        <rect width="220" height="380" rx="10" fill="url(#g3)"/>
+      </g>
+      <g transform="translate(1020,-20)" opacity="0.3">
+        <rect width="220" height="380" rx="10" fill="url(#g2)"/>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(0,2980)">
+    <rect width="1200" height="900" fill="#FBF5EA"/>
+    <g transform="translate(600,150)" text-anchor="middle">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#8B4513" letter-spacing="3">03 · EXPERIENCIAS</text>
+      <text y="100" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#3E2C1C">Vive la</text>
+      <text y="180" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#8B4513">aventura</text>
+    </g>
+    <g transform="translate(80,460)">
+      <g>
+        <rect width="340" height="380" rx="10" fill="#FFFFFF"/>
+        <rect width="340" height="200" rx="10" fill="#3D4A2A"/>
+        <text x="20" y="240" font-family="Fraunces, Georgia, serif" font-size="13" fill="#8B4513" font-weight="600">01</text>
+        <text x="20" y="270" font-family="Fraunces, Georgia, serif" font-size="22" fill="#3E2C1C">Trekking del Oso</text>
+        <text x="20" y="305" font-family="Inter, sans-serif" font-size="12" fill="#6B5532">4 hrs ·难度 Media</text>
+      </g>
+      <g transform="translate(360,0)">
+        <rect width="340" height="380" rx="10" fill="#FFFFFF"/>
+        <rect width="340" height="200" rx="10" fill="#8B6F47"/>
+        <text x="20" y="240" font-family="Fraunces, Georgia, serif" font-size="13" fill="#8B4513" font-weight="600">02</text>
+        <text x="20" y="270" font-family="Fraunces, Georgia, serif" font-size="22" fill="#3E2C1C">Avistamiento de Aves</text>
+        <text x="20" y="305" font-family="Inter, sans-serif" font-size="12" fill="#6B5532">3 hrs · Fácil</text>
+      </g>
+      <g transform="translate(720,0)">
+        <rect width="340" height="380" rx="10" fill="#FFFFFF"/>
+        <rect width="340" height="200" rx="10" fill="#1F1611"/>
+        <text x="20" y="240" font-family="Fraunces, Georgia, serif" font-size="13" fill="#8B4513" font-weight="600">03</text>
+        <text x="20" y="270" font-family="Fraunces, Georgia, serif" font-size="22" fill="#3E2C1C">Fotografía Nocturna</text>
+        <text x="20" y="305" font-family="Inter, sans-serif" font-size="12" fill="#6B5532">5 hrs ·难度 Media</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(0,3880)">
+    <rect width="1200" height="900" fill="#F4E8D8"/>
+    <g transform="translate(600,150)" text-anchor="middle">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#8B4513" letter-spacing="3">04 · GALERÍA</text>
+      <text y="100" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#3E2C1C">Fragmentos del</text>
+      <text y="180" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#8B4513">paraíso</text>
+    </g>
+    <g transform="translate(360,420)">
+      <rect width="120" height="32" rx="16" fill="#3E2C1C"/>
+      <text x="60" y="21" font-family="Inter, sans-serif" font-size="11" font-weight="500" fill="#F4E8D8" text-anchor="middle">Todos</text>
+      <text x="220" y="21" font-family="Inter, sans-serif" font-size="11" fill="#6B5532">Fauna</text>
+      <text x="300" y="21" font-family="Inter, sans-serif" font-size="11" fill="#6B5532">Flora</text>
+      <text x="360" y="21" font-family="Inter, sans-serif" font-size="11" fill="#6B5532">Paisajes</text>
+      <text x="450" y="21" font-family="Inter, sans-serif" font-size="11" fill="#6B5532">Arqueología</text>
+    </g>
+    <g transform="translate(80,500)">
+      <rect width="240" height="320" rx="8" fill="url(#g2)"/>
+      <rect x="260" y="0" width="180" height="150" rx="8" fill="url(#g3)"/>
+      <rect x="460" y="0" width="180" height="150" rx="8" fill="url(#g2)"/>
+      <rect x="660" y="0" width="380" height="150" rx="8" fill="url(#g3)"/>
+      <rect x="260" y="170" width="180" height="150" rx="8" fill="url(#g2)"/>
+      <rect x="460" y="170" width="180" height="320" rx="8" fill="url(#g1)"/>
+      <rect x="660" y="170" width="180" height="150" rx="8" fill="url(#g2)"/>
+      <rect x="860" y="170" width="180" height="150" rx="8" fill="url(#g3)"/>
+      <rect x="260" y="340" width="380" height="150" rx="8" fill="url(#g2)"/>
+      <rect x="660" y="340" width="180" height="150" rx="8" fill="url(#g1)"/>
+      <rect x="860" y="340" width="180" height="320" rx="8" fill="url(#g2)"/>
+    </g>
+  </g>
+
+  <g transform="translate(0,4780)">
+    <rect width="1200" height="700" fill="#3E2C1C"/>
+    <g transform="translate(600,150)" text-anchor="middle">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="3">05 · LÍNEA DE TIEMPO</text>
+      <text y="100" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#F4E8D8">Décadas de</text>
+      <text y="180" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#C8A464">compromiso</text>
+    </g>
+    <g transform="translate(0,460)">
+      <line x1="60" y1="60" x2="1140" y2="60" stroke="rgba(244,232,216,0.2)" stroke-width="1"/>
+      <g>
+        <rect x="60" y="20" width="180" height="160" rx="10" fill="rgba(244,232,216,0.05)"/>
+        <text x="80" y="60" font-family="Fraunces, Georgia, serif" font-size="36" fill="#C8A464" font-weight="300">1985</text>
+        <text x="80" y="100" font-family="Fraunces, Georgia, serif" font-size="16" fill="#F4E8D8">Primer registro</text>
+        <text x="80" y="125" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.6)">Avistamiento del oso</text>
+      </g>
+      <g transform="translate(200,0)">
+        <rect x="60" y="20" width="180" height="160" rx="10" fill="rgba(244,232,216,0.05)"/>
+        <text x="80" y="60" font-family="Fraunces, Georgia, serif" font-size="36" fill="#C8A464" font-weight="300">2001</text>
+        <text x="80" y="100" font-family="Fraunces, Georgia, serif" font-size="16" fill="#F4E8D8">Fundación</text>
+        <text x="80" y="125" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.6)">Chaparri nace</text>
+      </g>
+      <g transform="translate(400,0)">
+        <rect x="60" y="20" width="180" height="160" rx="10" fill="rgba(244,232,216,0.05)"/>
+        <text x="80" y="60" font-family="Fraunces, Georgia, serif" font-size="36" fill="#C8A464" font-weight="300">2010</text>
+        <text x="80" y="100" font-family="Fraunces, Georgia, serif" font-size="16" fill="#F4E8D8">Reconocimiento</text>
+        <text x="80" y="125" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.6)">ACP oficial</text>
+      </g>
+      <g transform="translate(600,0)">
+        <rect x="60" y="20" width="180" height="160" rx="10" fill="rgba(244,232,216,0.05)"/>
+        <text x="80" y="60" font-family="Fraunces, Georgia, serif" font-size="36" fill="#C8A464" font-weight="300">2018</text>
+        <text x="80" y="100" font-family="Fraunces, Georgia, serif" font-size="16" fill="#F4E8D8">Récord</text>
+        <text x="80" y="125" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.6)">12k visitantes</text>
+      </g>
+      <g transform="translate(800,0)">
+        <rect x="60" y="20" width="180" height="160" rx="10" fill="rgba(244,232,216,0.05)" stroke="#C8A464"/>
+        <text x="80" y="60" font-family="Fraunces, Georgia, serif" font-size="36" fill="#C8A464" font-weight="300">2024</text>
+        <text x="80" y="100" font-family="Fraunces, Georgia, serif" font-size="16" fill="#F4E8D8">Hoy</text>
+        <text x="80" y="125" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.6)">40 años</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(0,5480)">
+    <rect width="1200" height="900" fill="#FBF5EA"/>
+    <g transform="translate(600,150)" text-anchor="middle">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#8B4513" letter-spacing="3">06 · MAPA INTERACTIVO</text>
+      <text y="100" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#3E2C1C">Explora el</text>
+      <text y="180" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#8B4513">territorio</text>
+    </g>
+    <g transform="translate(80,460)">
+      <rect width="720" height="380" rx="10" fill="#E8D4A8"/>
+      <g opacity="0.6">
+        <path d="M0 280 Q 200 240 400 260 T 720 240 L 720 380 L 0 380 Z" fill="#8B6F47"/>
+        <path d="M100 200 Q 250 150 400 180 T 600 200" fill="none" stroke="#5C6B3F" stroke-width="2"/>
+      </g>
+      <circle cx="280" cy="160" r="6" fill="#C8A464"/>
+      <circle cx="400" cy="200" r="6" fill="#C8A464"/>
+      <circle cx="200" cy="260" r="6" fill="#C8A464"/>
+      <circle cx="500" cy="220" r="6" fill="#C8A464"/>
+      <circle cx="350" cy="300" r="6" fill="#C8A464"/>
+      <text x="20" y="30" font-family="Inter, sans-serif" font-size="10" font-weight="600" fill="#3E2C1C" letter-spacing="2">LEYENDA</text>
+    </g>
+    <g transform="translate(820,460)">
+      <rect width="300" height="380" rx="10" fill="#FFFFFF"/>
+      <text x="20" y="40" font-family="Fraunces, Georgia, serif" font-size="20" fill="#3E2C1C">Puntos de Interés</text>
+      <g font-family="Inter, sans-serif" font-size="11" fill="#3E2C1C">
+        <text x="20" y="80" font-weight="600" fill="#8B4513">01</text>
+        <text x="50" y="80" font-weight="500">Mirador Principal</text>
+        <text x="50" y="95" font-size="10" fill="#6B5532">Vista 360° del valle</text>
+        <text x="20" y="130" font-weight="600" fill="#8B4513">02</text>
+        <text x="50" y="130" font-weight="500">Sendero del Oso</text>
+        <text x="50" y="145" font-size="10" fill="#6B5532">Hábitat del oso andino</text>
+        <text x="20" y="180" font-weight="600" fill="#8B4513">03</text>
+        <text x="50" y="180" font-weight="500">Reserva del Guan</text>
+        <text x="50" y="195" font-size="10" fill="#6B5532">Zona de avistamiento</text>
+        <text x="20" y="230" font-weight="600" fill="#8B4513">04</text>
+        <text x="50" y="230" font-weight="500">Yacimiento Helicoprion</text>
+        <text x="50" y="245" font-size="10" fill="#6B5532">Fósiles de 250 Ma</text>
+        <text x="20" y="280" font-weight="600" fill="#8B4513">05</text>
+        <text x="50" y="280" font-weight="500">Centro de Visitantes</text>
+        <text x="50" y="295" font-size="10" fill="#6B5532">Recepción y museo</text>
+        <text x="20" y="330" font-weight="600" fill="#8B4513">06</text>
+        <text x="50" y="330" font-weight="500">Zona de Camping</text>
+        <text x="50" y="345" font-size="10" fill="#6B5532">Acampe bajo las estrellas</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(0,6380)">
+    <rect width="1200" height="900" fill="#F4E8D8"/>
+    <g transform="translate(600,150)" text-anchor="middle">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#8B4513" letter-spacing="3">07 · CÓMO VISITAR</text>
+      <text y="100" font-family="Fraunces, Georgia, serif" font-size="56" font-weight="300" fill="#3E2C1C">Tu próxima</text>
+      <text y="170" font-family="Fraunces, Georgia, serif" font-size="56" font-weight="300" font-style="italic" fill="#8B4513">aventura empieza aquí</text>
+    </g>
+    <g transform="translate(80,420)">
+      <g>
+        <rect width="260" height="180" rx="10" fill="#FBF5EA"/>
+        <circle cx="130" cy="50" r="22" fill="#3E2C1C"/>
+        <text x="130" y="110" font-family="Fraunces, Georgia, serif" font-size="16" fill="#3E2C1C" text-anchor="middle">Ubicación</text>
+        <text x="130" y="135" font-family="Inter, sans-serif" font-size="11" fill="#6B5532" text-anchor="middle">Chongoyape, Lambayeque</text>
+      </g>
+      <g transform="translate(280,0)">
+        <rect width="260" height="180" rx="10" fill="#FBF5EA"/>
+        <circle cx="130" cy="50" r="22" fill="#3E2C1C"/>
+        <text x="130" y="110" font-family="Fraunces, Georgia, serif" font-size="16" fill="#3E2C1C" text-anchor="middle">Mejor Época</text>
+        <text x="130" y="135" font-family="Inter, sans-serif" font-size="11" fill="#6B5532" text-anchor="middle">Mayo a octubre</text>
+      </g>
+      <g transform="translate(560,0)">
+        <rect width="260" height="180" rx="10" fill="#FBF5EA"/>
+        <circle cx="130" cy="50" r="22" fill="#3E2C1C"/>
+        <text x="130" y="110" font-family="Fraunces, Georgia, serif" font-size="16" fill="#3E2C1C" text-anchor="middle">Qué Llevar</text>
+        <text x="130" y="135" font-family="Inter, sans-serif" font-size="11" fill="#6B5532" text-anchor="middle">Ropa ligera, binoculares</text>
+      </g>
+      <g transform="translate(840,0)">
+        <rect width="260" height="180" rx="10" fill="#FBF5EA"/>
+        <circle cx="130" cy="50" r="22" fill="#3E2C1C"/>
+        <text x="130" y="110" font-family="Fraunces, Georgia, serif" font-size="16" fill="#3E2C1C" text-anchor="middle">Tarifas</text>
+        <text x="130" y="135" font-family="Inter, sans-serif" font-size="11" fill="#6B5532" text-anchor="middle">Desde S/ 35 por persona</text>
+      </g>
+    </g>
+    <g transform="translate(80,640)">
+      <rect width="1040" height="220" rx="14" fill="#3E2C1C"/>
+      <text x="40" y="50" font-family="Fraunces, Georgia, serif" font-size="22" fill="#F4E8D8">Reserva tu experiencia</text>
+      <g transform="translate(40,80)">
+        <rect width="480" height="48" rx="8" fill="rgba(244,232,216,0.05)" stroke="rgba(244,232,216,0.15)"/>
+        <text x="20" y="30" font-family="Inter, sans-serif" font-size="11" fill="#C8A464" letter-spacing="2">NOMBRE</text>
+        <rect x="500" y="0" width="480" height="48" rx="8" fill="rgba(244,232,216,0.05)" stroke="rgba(244,232,216,0.15)"/>
+        <text x="520" y="30" font-family="Inter, sans-serif" font-size="11" fill="#C8A464" letter-spacing="2">EMAIL</text>
+      </g>
+      <g transform="translate(40,144)">
+        <rect width="320" height="48" rx="8" fill="rgba(244,232,216,0.05)" stroke="rgba(244,232,216,0.15)"/>
+        <text x="20" y="30" font-family="Inter, sans-serif" font-size="11" fill="#C8A464" letter-spacing="2">FECHA</text>
+        <rect x="340" y="0" width="320" height="48" rx="8" fill="rgba(244,232,216,0.05)" stroke="rgba(244,232,216,0.15)"/>
+        <text x="360" y="30" font-family="Inter, sans-serif" font-size="11" fill="#C8A464" letter-spacing="2">PERSONAS</text>
+        <rect x="680" y="0" width="320" height="48" rx="8" fill="rgba(244,232,216,0.05)" stroke="rgba(244,232,216,0.15)"/>
+        <text x="700" y="30" font-family="Inter, sans-serif" font-size="11" fill="#C8A464" letter-spacing="2">EXPERIENCIA</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(0,7280)">
+    <rect width="1200" height="500" fill="#6B3410"/>
+    <rect width="1200" height="500" fill="rgba(0,0,0,0.4)"/>
+    <g transform="translate(600,180)" text-anchor="middle">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="3">08 · CONSERVACIÓN</text>
+      <text y="80" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" fill="#F4E8D8">Sé parte del</text>
+      <text y="160" font-family="Fraunces, Georgia, serif" font-size="64" font-weight="300" font-style="italic" fill="#C8A464">cambio</text>
+      <text y="220" font-family="Inter, sans-serif" font-size="16" fill="rgba(244,232,216,0.85)">Cada visita contribuye directamente a los programas de conservación.</text>
+      <rect x="-150" y="240" width="140" height="48" rx="24" fill="#C8A464"/>
+      <text x="-80" y="270" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#3E2C1C" text-anchor="middle">Donar ahora</text>
+      <rect x="20" y="240" width="180" height="48" rx="24" fill="none" stroke="rgba(244,232,216,0.4)"/>
+      <text x="110" y="270" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#F4E8D8" text-anchor="middle">Apadrina una especie</text>
+    </g>
+  </g>
+
+  <g transform="translate(0,7780)">
+    <rect width="1200" height="700" fill="#1F1611"/>
+    <g transform="translate(80,80)">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#C8A464" letter-spacing="3">CHAPARRI</text>
+      <text y="30" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.6)">Reserva Ecológica privada · Lambayeque, Perú</text>
+    </g>
+    <g transform="translate(80,180)">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="2">EXPLORAR</text>
+      <g font-family="Inter, sans-serif" font-size="12" fill="rgba(244,232,216,0.7)">
+        <text y="30">La Reserva</text>
+        <text y="55">Biodiversidad</text>
+        <text y="80">Experiencias</text>
+        <text y="105">Galería</text>
+        <text y="130">Mapa</text>
+      </g>
+    </g>
+    <g transform="translate(380,180)">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="2">VISITAR</text>
+      <g font-family="Inter, sans-serif" font-size="12" fill="rgba(244,232,216,0.7)">
+        <text y="30">Cómo llegar</text>
+        <text y="55">Tarifas</text>
+        <text y="80">Reservas</text>
+        <text y="105">FAQ</text>
+      </g>
+    </g>
+    <g transform="translate(620,180)">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="2">CONTACTO</text>
+      <g font-family="Inter, sans-serif" font-size="12" fill="rgba(244,232,216,0.7)">
+        <text y="30">info@chaparri.pe</text>
+        <text y="55">+51 74 123 4567</text>
+        <text y="80">Facebook</text>
+        <text y="105">Instagram</text>
+      </g>
+    </g>
+    <g transform="translate(900,180)">
+      <text font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#C8A464" letter-spacing="2">NEWSLETTER</text>
+      <text y="30" font-family="Inter, sans-serif" font-size="12" fill="rgba(244,232,216,0.7)">Recibe noticias de la reserva.</text>
+      <rect y="50" width="220" height="40" rx="20" fill="rgba(244,232,216,0.05)" stroke="rgba(244,232,216,0.15)"/>
+      <text x="20" y="75" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.4)">tu@email.com</text>
+    </g>
+    <line x1="80" y1="600" x2="1120" y2="600" stroke="rgba(244,232,216,0.1)"/>
+    <text x="80" y="660" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.5)">© 2024 Chaparri · Todos los derechos reservados</text>
+    <text x="1120" y="660" font-family="Inter, sans-serif" font-size="11" fill="rgba(244,232,216,0.5)" text-anchor="end">Hecho con 🌿 en Lambayeque</text>
+  </g>
+
+  <g transform="translate(0,8480)">
+    <rect width="1200" height="520" fill="url(#g4)"/>
+    <g transform="translate(600,260)" text-anchor="middle">
+      <text font-family="Fraunces, Georgia, serif" font-size="80" font-weight="300" fill="#C8A464" font-style="italic">— FIN —</text>
+      <text y="60" font-family="Inter, sans-serif" font-size="13" fill="#3E2C1C">MOCKUP COMPLETO · 1200×9000 · VISTA SCROLL</text>
+    </g>
+  </g>
+</svg>
